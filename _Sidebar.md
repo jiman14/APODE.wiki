@@ -11,4 +11,4 @@
         * [[Procesos|Programar-con-el-modelo-PODE#procesos]]
         * [[Vistas|Programar-con-el-modelo-PODE#vistas]]
         * [[Controles|Programar-con-el-modelo-PODE#controles]]
-* [[Programación orientada a estructuras de datos|Programación-orientada-a-estructuras-de-datos]]
+* [[Programación orientada a datos estructurados|Programación-orientada-a-datos-estructurados]]
