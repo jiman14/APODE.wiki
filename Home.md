@@ -1,5 +1,3 @@
-# Introducción
-
 **APODE** es un lanzador de aplicaciones construído siguiendo un modelo de programación orientado a datos estructurados.
 
 La aplicación consta de dos motores, uno de ejecución de programas y otro que actúa de manejador de vistas, este último permite la carga dinámica de controles gráficos. 
