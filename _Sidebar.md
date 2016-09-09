@@ -1,5 +1,5 @@
 * [[APODE|Home]]
-    * [[Retos conseguidos|Home#retos-conseguidos]]
+    * [[Objetivos de APODE|Home#objetivos-de-apode]]
 * [[Manual de uso rápido|Manual-de-uso]]
 * [[Modelo PODE|Modelo-PODE]]
     * [[Nociones básicas|Modelo-PODE#Nociones-basicas]]
@@ -11,3 +11,4 @@
         * [[Procesos|Modelo-PODE#procesos]]
         * [[Vistas|Modelo-PODE#vistas]]
         * [[Controles|Modelo-PODE#controles]]
+* [[Programación orientada a estructuras de datos|Programaci%C3%B3n-orientada-a-estructuras-de-datos]]
