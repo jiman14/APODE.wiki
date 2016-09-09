@@ -1,7 +1,7 @@
 * [[APODE|Home]]
     * [[Objetivos de APODE|Home#objetivos-de-apode]]
 * [[Manual de uso rápido|Manual-de-uso]]
-* [[Modelo PODE|Modelo-PODE]]
+* [[Modelo PODE|Programar-con-el-modelo-PODE]]
     * [[Nociones básicas|Modelo-PODE#Nociones-basicas]]
     * [[Lógica de la aplicación|Modelo-PODE#l%C3%B3gica-de-la-aplicaci%C3%B3n]]
     * [[Vistas en APODE|Modelo-PODE#vistas-en-apode]]
