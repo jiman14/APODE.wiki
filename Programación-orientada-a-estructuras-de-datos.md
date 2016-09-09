@@ -2,26 +2,26 @@
 
 **PODE** es un modelo que plantea un cambio radical con la filosofía de la POO (programación orientada a objetos). No se trata de un modelo de programación dirigida por datos o "Data-driven programming". 
 
-Los objetos en la POO tienen la intención de representar objetos en el mundo real, por lo que un objeto se entiende como "n conjunto de propiedades o atributos (datos) y de comportamiento o funcionalidad (métodos), los mismos que consecuentemente reaccionan a eventos." [[^1.|Programación-orientada-a-estructuras-de-datos#referencias-bibliograficas]]
+Los objetos en la POO tienen la intención de representar objetos en el mundo real, por lo que un objeto se entiende como "n conjunto de propiedades o atributos (datos) y de comportamiento o funcionalidad (métodos), los mismos que consecuentemente reaccionan a eventos." [[Ref 1.|Programación-orientada-a-estructuras-de-datos#referencias-bibliogr%C3%A1ficas]]
 Sin embargo en el modelo PODE los objetos están orientados sólo a los datos.
 
 Los métodos en PODE están aislados de los datos y se organizan en una estructura aparte de manera jerarquizada, esto que a priori podría no ser lógico, tiene muchas ventajas:
 
-1. Está enfocado al uso de base de datos documentales
+* Está enfocado al uso de base de datos de documentos
+* Facilita la comunicación entre aplicaciones
+* Permite la programación en caliente (sin detener el depurador)
 
-2. Facilita la transmisión de datos a otras aplicaciones PODE
+## BBDD transaccionales vs bbdd orientadas a documentos
 
-3. Se elimina la necesidad de tener librerías de acceso a datos
+Los sistemas basados en bases de datos transaccionales necesitan el mantenimiento de dos sistemas en paralelo, el modelo de datos relacional y el modelo de datos lógico. Grandes librerías de acceso a datos facilitan esta tarea, pero no están exentas de complejidad, además una vez construido el modelo la modificación de éste no es trivial.
 
-4. Permite la programación en caliente (sin detener el depurador)
+Los sistemas basados en bbdd orientadas a documentos no necesitan grandes librerías de acceso a datos, la serialización / de-serialización de Json es suficiente para importar la información de forma estructurada.
 
-5. Se elimina la necesidad de elementos de programación complejos como la herencia, las interfaces
+Las bbdd transaccionales se han demostrado no tan eficientes cuando se trata de grandes cantidades de información y las grandes plataformas como Google, Facebook, etc. usan bases de datos sencillas y rápidas, las bbdd orientadas a objetos como MongoDB son más ágiles a la hora de recuperar información, además de facilitar la escalabilidad.
 
-
-El objetivo de esta página es diferenciar la filosofía de este modelo con su principal la POO.
-
-## ¿Qué es el modelo PODE?
-
+Para lograr una mayor eficiencia es común usar usar procedimientos almacenados y funciones en las bbdd transacionales, y esto tiene consecuencias:
+* Mantener la lógica de negocio en la bbdd dificulta la depuración y la trazabilidad de la aplicación.
+* El código que se ejecuta en la bbdd debe escribirse en un pseudo-lenguaje más restrictivo y menos funcional pues no es fácil acceder a la información de la aplicación desde él.
 
 
 ## Referencias bibliográficas
