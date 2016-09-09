@@ -5,9 +5,8 @@ Para programar aplicaciones en APODE hay que realizar dos tareas bien diferencia
 
 ## Describir la aplicación
 
-En el modelo PODE se diferencia claramente los datos de la lógica de la aplicación. Los datos se almacenan en documentos Json y la lógica de la aplicación también se define en este formato.
+En el modelo PODE la lógica de la aplicación y la interfaz gráfica están descritas en documentos Json. Todos los fichero descriptivos se almacenan en la carpeta del proyecto "AppData" que a su vez incluye los siguientes elementos organizativos:
 
-La carpeta del proyecto "AppData" incluye varias carpetas:
  - Data: guarda los documentos de datos (si no se usa una bbdd orientada a documentos como MongoDB)
  - Debug: guarda las trazas del manejador de depuración.
  - Errors: guarda las excepciones producidas por los programas y por el manejador de vistas
