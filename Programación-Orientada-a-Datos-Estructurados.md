@@ -33,6 +33,14 @@ En la programación orientada a objetos (POO) la serialización de los objetos s
 
 En el modelo PODE se aísla la información en objetos Json, la ventaja de estos objetos es que pueden contener información jerarquizada que no es necesario cargar en complicadas estructuras de clases ya que el propio deserializador ofrece dinámicamente al proceso un objeto con los datos cargados. Por lo que el aumento de la complejidad del modelo de datos es transparente para el proceso de serialización.
 
+## Programación en caliente
+
+Las expresiones LAMBDA suelen ser complicadas de entender y requieren un esfuerzo adicional aumentando el coste del mantenimiento, por lo que el reto en APODE ha sido conseguir el mismo efecto sin modificar la lógica de programación.
+
+Para ello se utiliza la potencia de **Visual Studio** que posee un gran depurador, un buen inspector de variables y un versátil módulo de ejecución en tiempo real desde línea de comandos, entre otros, para agilizar la programación.
+
+La habilidad de “**editar y continuar**” de VS ha sido la clave para conseguir programar en caliene. ¿Cómo? Eliminando la “necesidad” de crear funciones. Cada proceso tiene asociado un ID por lo que se pueden crear procesos dinámicamente y escribir su código (sin volver a compilar) utilizando “cases” en lugar de funciones.
+
 
 ## Referencias bibliográficas
 
