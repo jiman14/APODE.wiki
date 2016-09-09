@@ -39,8 +39,8 @@ Una aplicación en APODE tiene un único punto de entrada proporcionado por la v
 Las vistas hijas creadas tienen a su vez un diccionario de variables que facilita la interacción entre los programas que se ejecutan dentro en esta vista, cuando la vista hija se cierra se elimina el diccionario de variables.
 
 Cada vista está definida en un fichero JSON que contiene la descripción de los controles de usuario que se podrán cargar en ella. El proceso de carga de la vista es el siguiente:
-1. carga del control principal de la vista (cuyo nombre coincide con el de la vista) 
-2. carga de los controles hijos contenidos en la propiedad “controls*” de cada control, de sus propiedades y sus eventos**
++ carga del control principal de la vista (cuyo nombre coincide con el de la vista) 
++ carga de los controles hijos contenidos en la propiedad “controls*” de cada control, de sus propiedades y sus eventos**
 
 *Los controles que no se cargan al inicio porque no tienen un padre asociado (en “controls”), se pueden cargar dinámicamente usando la funcionalidad proporcionada por la clase CView.
 
