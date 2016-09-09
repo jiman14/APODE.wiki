@@ -17,19 +17,19 @@ Para facilitar la programación de los procesos se proporciona acceso a los sigu
     * las variables globales de la aplicación (CGlobals), también accesible desde el objeto **Globals **
     * el manejador de mensajes de excepciones (TErrors), también acesible desde el objeto  **errors**
     * el manejador log de depuración (TDebug), también accesible desde el objeto **debug**
-vm (CViewsManager): gestor de vistas, facilita la creación y destrucción de vistas.
-prc (TProcess): acceso al descriptor de proceso en ejecución
-view (CView): proporciona funcionalidad para gestionar controles:
-Gestión de controles, propiedades y eventos. Acceso por nombre y guid.
-Acceso al diccionario de variables de la vista
-event_desc (CEventDesc): acceso a la información del evento:
-información de la vista que lanzó el evento
-información del control: nombre y 
-fireCtrl (object): control que lanza el evento
-args (object[]): objetos resultantes de lanzar el evento del control gráfico.
-mainCtrl (Control); Control principal (Main form ó User control) de la vista que lanzó el evento.
-fireCtrl (Control); Control que lanza el evento (equivalente a event_desc.fireCtrl)
-args (object[]); objetos resultantes de lanzar el evento del control gráfico (equivalente a event_desc.args).
+2. **vm** (CViewsManager): gestor de vistas, facilita la creación y destrucción de vistas.
+3. **prc** (TProcess): acceso al descriptor de proceso en ejecución
+4. **view** (CView): proporciona funcionalidad para gestionar controles:
+    * Gestión de controles, propiedades y eventos. Acceso por nombre y guid.
+    * Acceso al diccionario de variables de la vista
+5. **event_desc** (CEventDesc): acceso a la información del evento:
+    * información de la vista que lanzó el evento
+    * información del control: nombre y 
+6. **fireCtrl** (object): control que lanza el evento
+7. **args** (object[]): objetos resultantes de lanzar el evento del control gráfico.
+8. **mainCtrl** (Control); Control principal (Main form ó User control) de la vista que lanzó el evento.
+9. **fireCtrl** (Control); Control que lanza el evento (equivalente a event_desc.fireCtrl)
+10. **args** (object[]); objetos resultantes de lanzar el evento del control gráfico (equivalente a event_desc.args).
 
 
 Vistas en APODE
