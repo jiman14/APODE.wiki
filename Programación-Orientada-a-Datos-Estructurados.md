@@ -23,3 +23,5 @@ Para lograr una mayor eficiencia es común usar usar procedimientos almacenados 
 
 
 ## Referencias bibliográficas
+
+1. Coad, P; Yourdon, E. (1991). Prentice-Hall International editions, ed. Object-oriented Design. [[ISBN 9780136300700|https://es.wikipedia.org/wiki/Especial:FuentesDeLibros/9780136300700]].
