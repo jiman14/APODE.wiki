@@ -1,9 +1,9 @@
 ## Crear un proyecto nuevo
 
 Para iniciar un proyecto en blanco: 
-1.- Descomprimir el paquete "APODE - proyecto vacío.rar" que hay en la raiz del proyecto.
-2.- Abrir la solución con Visual Studio 2015
-3.- Compilar la solución
+1. Descomprimir el paquete "APODE - proyecto vacío.rar" que hay en la raiz del proyecto.
+1. Abrir la solución con Visual Studio 2015
+1. Compilar la solución
 
 A continuación en este manual se describen las entidades básicas y la metodología de programación.
 
