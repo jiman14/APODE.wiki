@@ -5,3 +5,8 @@
     * [[Lógica de la aplicación|Modelo-PODE#l%C3%B3gica-de-la-aplicaci%C3%B3n]]
     * [[Vistas en APODE|Modelo-PODE#vistas-en-apode]]
     * [[Programas y procesos en APODE|Modelo-PODE#programas-y-procesos-en-apode]]
+    * [[Entidades en apode|Modelo-PODE#entidades-de-apode]]
+        * [[Programas|Modelo-PODE#programas]]
+        * [[Procesos|Modelo-PODE#procesos]]
+        * [[Vistas|Modelo-PODE#vistas]]
+        * [[Controles|Modelo-PODE#controles]]
