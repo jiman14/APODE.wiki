@@ -1,9 +1,24 @@
 
-Cada aplicación consta de dos partes: 
-- La carpeta \AppData: que contiene las descripciones  de las entidades APODE.
-- El fichero \APODE_Core\Logic\CLogic.cs: Que contiene todo el código de la aplicación, concretamente el código está dentro de la función: **execute_process***.
+Para programar aplicaciones en APODE hay que realizar dos tareas bien diferenciadas: 
+- Describir la aplicación
+- Escribir el código necesario para nuestra aplicación 
 
+## Describir la aplicación
 
+En el modelo PODE se diferencia claramente los datos de la lógica de la aplicación. Los datos se almacenan en documentos Json y la lógica de la aplicación también se define en este formato.
+
+La carpeta del proyecto "AppData" incluye varias carpetas:
+ - Data: guarda los documentos de datos (si no se usa una bbdd orientada a documentos como MongoDB)
+ - Debug: guarda las trazas del manejador de depuración.
+ - Errors: guarda las excepciones producidas por los programas y por el manejador de vistas
+ - Processes: Almacena jerarquicamente los procesos
+ - Programs: Almacena jerárquicamente los programas siguiendo la estructura lógica de la aplicación
+ - Schemas: guarda los esquemas Json de validación de las entidades usadas
+ - Temp: almacenamiento temporal (opcional)
+ - Views: Almacena las jerárquicacmente las vistas siguiendo la estructura lógica de la interfaz de usuario
+
+En el apartado [[Entidades de APODE|Programar-con-el-modelo-PODE#entidades-de-apode]]
+ 
 ## Lógica de la aplicación
 
 Todo el código de la aplicación se encuentra en la función “execute_process” del fichero “CLogic.cs”
