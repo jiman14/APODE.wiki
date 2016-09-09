@@ -1,4 +1,3 @@
-## Nociones básicas
 
 Cada aplicación consta de dos partes: 
 - La carpeta \AppData: que contiene las descripciones  de las entidades APODE.
