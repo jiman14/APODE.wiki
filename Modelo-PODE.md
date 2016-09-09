@@ -66,7 +66,7 @@ Permitir aportar información a determinadas entidades ayuda a enriquecer el sis
 Los descriptores de las entidades se deben jerarquizar siguiendo el esquema desarrollado en el análisis funcional inicial. De manera que el resultado de dicho análisis se materialice en el germen de la aplicación.
 
 
-**Programas**
+### Programas
 
 Se usa para describir la lógica de la aplicación a alto nivel, la organización jerárquica es libre. Un posible esquema sería el siguiente:
 
@@ -101,7 +101,7 @@ Toda la información añadida a esta estructura será accesible desde cada proce
 El campo “Variables” es un diccionario que facilita la comunicación entre los procesos. Y “Logic” mantiene una lista de procesos que se ejecutarán en el orden establecido. 
 
 
-**Procesos**
+### Procesos
 
 El proceso es la unidad básica y estará asociada a su código por el Guid.
 
@@ -126,7 +126,7 @@ La descripción de las entradas y salidas permite realizar análisis previos par
 ```
 
 
-**Vistas**
+### Vistas
 
 Se usan para describir la estructura de la interfaz de usuario. La organización jerárquica es libre. Un posible esquema sería el siguiente:
 
@@ -148,7 +148,7 @@ El proceso puede acceder en todo momento a la vista activa, sus variables y cont
 Las vistas proporcionan un diccionario de variables accesible a todos los programas que facilita la interacción entre los mismos.
 
 
-**Controles**
+### Controles
 
 El motor de la interfaz de usuario carga dinámicamente los controles, por lo que una vez cargados para ganar en velocidad es aconsejable no eliminarlos sino ocultarlos y recargar su contenido si es necesario.
 El tipo del control puede hacer referencia a librerías externas que se cargarán dinámicamente.
