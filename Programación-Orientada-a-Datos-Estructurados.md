@@ -21,6 +21,10 @@ Para lograr una mayor eficiencia es común usar usar procedimientos almacenados 
 * Mantener la lógica de negocio en la bbdd dificulta la depuración y la trazabilidad de la aplicación.
 * El código que se ejecuta en la bbdd debe escribirse en un pseudo-lenguaje más restrictivo y menos funcional pues no es fácil acceder a la información de la aplicación desde él.
 
+## Comunicación entre aplicaciones
+
+En la programación orientada a objetos (POO) la serialización de los objetos se complica porque no solo están compuestos de datos. En el modelo PODE se aísla la información en objetos Json, la ventaja de estos objetos es que pueden contener información jerarquizada que no es necesario cargar en complicadas estructuras de clases ya que el propio deserializador ofrece dinámicamente al proceso un objeto con los datos cargados. 
+
 
 ## Referencias bibliográficas
 
