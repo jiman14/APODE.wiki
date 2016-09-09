@@ -39,8 +39,8 @@ Una aplicación en APODE tiene un único punto de entrada proporcionado por la v
 Las vistas hijas creadas tienen a su vez un diccionario de variables que facilita la interacción entre los programas que se ejecutan dentro en esta vista, cuando la vista hija se cierra se elimina el diccionario de variables.
 
 Cada vista está definida en un fichero JSON que contiene la descripción de los controles de usuario que se podrán cargar en ella. El proceso de carga de la vista es el siguiente:
-    1) carga del control principal de la vista (cuyo nombre coincide con el de la vista) 
-    2) carga de los controles hijos contenidos en la propiedad “controls*” de cada control, de sus propiedades y sus eventos**
+1. carga del control principal de la vista (cuyo nombre coincide con el de la vista) 
+2. carga de los controles hijos contenidos en la propiedad “controls*” de cada control, de sus propiedades y sus eventos**
 
 *Los controles que no se cargan al inicio porque no tienen un padre asociado (en “controls”), se pueden cargar dinámicamente usando la funcionalidad proporcionada por la clase CView.
 
@@ -54,6 +54,6 @@ El programa descrito en JSON contiene la lista de procesos / programas a ejecuta
 Para alterar el flujo del código no existen condicionales ni bucles, todo se puede resolver con llamando usando tres opciones de sistema:
 
 
-El programa  “call” permite lanzar un programa dentro de otro. La funcionalidad está accesible dentro de CLogic.cs y permite un modificador, el sufijo: “&” que encola la ejecución del programa al final del que está en curso.
-El método “sys.ForceExit” dentro de algún proceso, fuerza la detención de un programa al finalizar la ejecución del proceso actual. Si se ejecutarán los programas ya encolados.
-El programa “cron”: ejecuta un programa cada n milisegundos. 
++ El programa  “call” permite lanzar un programa dentro de otro. La funcionalidad está accesible dentro de CLogic.cs y permite un modificador, el sufijo: “&” que encola la ejecución del programa al final del que está en curso.
++ El método “sys.ForceExit” dentro de algún proceso, fuerza la detención de un programa al finalizar la ejecución del proceso actual. Si se ejecutarán los programas ya encolados.
++ El programa “cron”: ejecuta un programa cada n milisegundos. 
