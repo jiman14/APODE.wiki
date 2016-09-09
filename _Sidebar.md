@@ -1,3 +1,3 @@
-* </Introduccion> Introducción
-* Modelo PODE
+* Introducción
+* [Modelo PODE[Modelo PODE]]
 * Aplicaciones PODE
