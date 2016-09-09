@@ -23,7 +23,11 @@ Para lograr una mayor eficiencia es común usar usar procedimientos almacenados 
 
 ## Comunicación entre aplicaciones
 
-En la programación orientada a objetos (POO) la serialización de los objetos se complica porque no solo están compuestos de datos. En el modelo PODE se aísla la información en objetos Json, la ventaja de estos objetos es que pueden contener información jerarquizada que no es necesario cargar en complicadas estructuras de clases ya que el propio deserializador ofrece dinámicamente al proceso un objeto con los datos cargados. 
+En la programación orientada a objetos (POO) la serialización de los objetos se complica porque no solo están compuestos de datos. Y las librerías que facilitan la comunicación con los proveedores de datos también tienen sus inconvenientes como se expone en el punto anterior. 
+
+En el modelo PODE se aísla la información en objetos Json, la ventaja de estos objetos es que pueden contener información jerarquizada que no es necesario cargar en complicadas estructuras de clases ya que el propio deserializador ofrece dinámicamente al proceso un objeto con los datos cargados. 
+
+Por lo que el aumento de la complejidad del modelo de datos es transparente para el proceso de serialización.
 
 
 ## Referencias bibliográficas
