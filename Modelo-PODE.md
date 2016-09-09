@@ -13,8 +13,8 @@ Un “switch case” se encarga de ejecutar el código del proceso activo. Esto 
 
 Para facilitar la programación de los procesos se proporciona acceso a los siguientes objetos:
 
-1. **sys **(CSystem): proporciona acceso a 
-    * las variables globales de la aplicación (CGlobals), también accesible desde el objeto **Globals **
+1. **sys** (CSystem): proporciona acceso a 
+    * las variables globales de la aplicación (CGlobals), también accesible desde el objeto **Globals**
     * el manejador de mensajes de excepciones (TErrors), también acesible desde el objeto  **errors**
     * el manejador log de depuración (TDebug), también accesible desde el objeto **debug**
 2. **vm** (CViewsManager): gestor de vistas, facilita la creación y destrucción de vistas.
@@ -32,22 +32,22 @@ Para facilitar la programación de los procesos se proporciona acceso a los sigu
 10. **args** (object[]); objetos resultantes de lanzar el evento del control gráfico (equivalente a event_desc.args).
 
 
-Vistas en APODE
+## Vistas en APODE
 
 Una aplicación en APODE tiene un único punto de entrada proporcionado por la vista “MainView”. Esta vista normalmente debería mantenerse en memoria mientras la aplicación está activa. Y da soporte a las variables globales que se necesiten mantener en la aplicación.
 
 Las vistas hijas creadas tienen a su vez un diccionario de variables que facilita la interacción entre los programas que se ejecutan dentro en esta vista, cuando la vista hija se cierra se elimina el diccionario de variables.
 
 Cada vista está definida en un fichero JSON que contiene la descripción de los controles de usuario que se podrán cargar en ella. El proceso de carga de la vista es el siguiente:
-carga del control principal de la vista (cuyo nombre coincide con el de la vista) 
-carga de los controles hijos contenidos en la propiedad “controls*” de cada control, de sus propiedades y sus eventos**
+    1) carga del control principal de la vista (cuyo nombre coincide con el de la vista) 
+    2) carga de los controles hijos contenidos en la propiedad “controls*” de cada control, de sus propiedades y sus eventos**
 
 *Los controles que no se cargan al inicio porque no tienen un padre asociado (en “controls”), se pueden cargar dinámicamente usando la funcionalidad proporcionada por la clase CView.
 
 **Los eventos se relacionan internamente con el programa que ejecutarán y cuando se lanzan de pasan dinámicamente los argumentos del evento al programa ejecutado.
 
 
-Programas y procesos en APODE
+## Programas y procesos en APODE
 
 El programa descrito en JSON contiene la lista de procesos / programas a ejecutar 
 
