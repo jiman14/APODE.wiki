@@ -1,5 +1,9 @@
 En el apartado [[Code|https://github.com/jiman14/APODE]] se puede descargar el proyecto con una aplicación de ejemplo (un gestor de notas postit) y dentro de él se incluye un proyecto en blanco para empezar con una aplicación desde cero.
 
+Para programar usando este modelo es conveniente conocer el [[modelo PODE|Programar-con-el-modelo-PODE]]. 
+
+El proyecto está preparado para Visual Studio 2015, no necesita de ningún extra.
+
 ## Crear un proyecto nuevo
 
 Para iniciar un proyecto en blanco: 
