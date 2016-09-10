@@ -12,3 +12,6 @@
         * [[Vistas|Programar-con-el-modelo-PODE#vistas]]
         * [[Controles|Programar-con-el-modelo-PODE#controles]]
 * [[Programación orientada a datos estructurados|Programación-orientada-a-datos-estructurados]]
+    * [[BBDD transaccionales vs bbdd orientadas a documentos|Programaci%C3%B3n-Orientada-a-Datos-Estructurados#bbdd-transaccionales-vs-bbdd-orientadas-a-documentos]]
+    * [[Comunicación entre aplicaciones|Programaci%C3%B3n-Orientada-a-Datos-Estructurados#comunicaci%C3%B3n-entre-aplicaciones]]
+    * [[Programación en caliente|Programaci%C3%B3n-Orientada-a-Datos-Estructurados#programaci%C3%B3n-en-caliente]]
