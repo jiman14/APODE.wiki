@@ -7,7 +7,7 @@ Los métodos en PODE están aislados de los datos y se organizan en una estructu
 
 * Está enfocado al uso de base de datos de documentos **NoSQL** [[(ref 2).|Programación-Orientada-a-Datos-Estructurados#referencias]]
 * Facilita la comunicación entre aplicaciones
-* Permite la programación en caliente (sin detener el depurador)
+* Permite la programación Non-Stop o (en caliente)
 
 ## SQL vs NoSQL
 
@@ -40,20 +40,21 @@ En la programación orientada a objetos (POO) la serialización de los objetos s
 
 En el modelo PODE se aísla la información en objetos Json, la ventaja de estos objetos es que pueden contener información jerarquizada que no es necesario cargar en complicadas estructuras de clases ya que el propio deserializador ofrece dinámicamente al proceso un objeto con los datos cargados. Por lo que el aumento de la complejidad del modelo de datos es transparente para el proceso de serialización.
 
-## Programación en caliente
+## Programación Non-Stop (en caliente)
 
-Las expresiones LAMBDA suelen ser complicadas de entender y requieren un esfuerzo adicional aumentando el coste del mantenimiento, por lo que el reto en APODE ha sido conseguir el mismo efecto sin modificar la lógica de programación.
+Las funciones anónimas y las expresiones LAMBDA [[(ref 6)|Programación-Orientada-a-Datos-Estructurados#referencias]] suelen ser complicadas de entender y requieren un esfuerzo adicional aumentando el coste del mantenimiento, por lo que el reto en APODE ha sido conseguir el mismo efecto sin incurrir en el coste que, a largo plazo, tiene el código excesivamente complejo.
 
 Para ello se utiliza la potencia de **[[Visual Studio|https://www.visualstudio.com/]]** que posee un gran depurador, un buen inspector de variables y un versátil módulo de ejecución en tiempo real desde línea de comandos, entre otros, para agilizar la programación.
 
-La habilidad de “**editar y continuar**” de VS ha sido la clave para conseguir programar en caliene. ¿Cómo? Eliminando la “necesidad” de crear funciones. Cada proceso tiene asociado un ID por lo que se pueden crear procesos dinámicamente y escribir su código (sin volver a compilar) utilizando “cases” en lugar de funciones.
+La habilidad de “**editar y continuar**” de Visual Studio ha sido la clave para conseguir programar en caliene. ¿Cómo? Eliminando la “necesidad” de crear funciones. Cada proceso tiene asociado un ID por lo que se pueden crear procesos dinámicamente y escribir su código (sin volver a compilar) utilizando “cases” en lugar de funciones.
 
 
-## Referencias
+## Referencias en Wikipedia
 
-1. [[Wikipedia: Programación orientada a objetos|https://es.wikipedia.org/wiki/Programaci%C3%B3n_orientada_a_objetos]].
-2. [[Wikipedia: NoSQL|https://es.wikipedia.org/wiki/NoSQL]]
+1. [[Programación orientada a objetos|https://es.wikipedia.org/wiki/Programaci%C3%B3n_orientada_a_objetos]].
+2. [[NoSQL|https://es.wikipedia.org/wiki/NoSQL]]
 3. [[SQL|https://es.wikipedia.org/wiki/SQL]]
-4. [[Wikipedia: JSON|https://es.wikipedia.org/wiki/JSON]]
-5. [[Wikipedia: Corba|https://es.wikipedia.org/wiki/CORBA]]
-6. [[Wikipedia: Servicios REST|https://es.wikipedia.org/wiki/Representational_State_Transfer]]
+4. [[JSON|https://es.wikipedia.org/wiki/JSON]]
+5. [[Corba|https://es.wikipedia.org/wiki/CORBA]]
+6. [[Servicios REST|https://es.wikipedia.org/wiki/Representational_State_Transfer]]
+7. [[funciones anónimas (Lambda)|https://en.wikipedia.org/wiki/Anonymous_function]]
