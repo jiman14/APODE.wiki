@@ -5,27 +5,34 @@ Sin embargo en el modelo PODE los objetos están orientados sólo a los datos.
 
 Los métodos en PODE están aislados de los datos y se organizan en una estructura aparte de manera jerarquizada, esto que a priori podría no ser lógico, tiene muchas ventajas:
 
-* Está enfocado al uso de base de datos de documentos
+* Está enfocado al uso de base de datos de documentos **NoSQL** [[(ref 2).|Programación-Orientada-a-Datos-Estructurados#referencias]]
 * Facilita la comunicación entre aplicaciones
 * Permite la programación en caliente (sin detener el depurador)
 
-## BBDD transaccionales vs bbdd orientadas a documentos
+## SQL vs NoSQL
 
-Los sistemas basados en bases de datos transaccionales necesitan el mantenimiento de dos sistemas en paralelo, el modelo de datos relacional y el modelo de datos lógico. Grandes librerías de acceso a datos facilitan esta tarea, pero no están exentas de complejidad, además una vez construido el modelo la modificación de éste no es trivial.
+Las bbdd NoSQL como **[[MongoDB|https://www.mongodb.com/es]]** aportan grandes ventajas tanto a proyectos pequeños como a los más grandes. La simplicidad de uso e integración y la escalabilidad son dos de sus bazas fundamentales. A continuación se exponen algunas de las ventajas con respecto las bbbdd SQL [[(ref 3)|Programación-Orientada-a-Datos-Estructurados#referencias]].
 
-Los sistemas basados en bbdd orientadas a documentos no necesitan grandes librerías de acceso a datos, la serialización / de-serialización de **Json** [[(ref 2)|Programación-Orientada-a-Datos-Estructurados#referencias]] es suficiente para importar la información de forma estructurada.
+### Librerías de acceso a datos
+Los sistemas basados en bbdd SQL necesitan el mantenimiento de dos sistemas en paralelo, el modelo de datos relacional y el modelo de datos lógico. Existen librerías de acceso a datos que facilitan esta tarea, pero no están exentas de complejidad, además una vez construido el modelo la modificación de éste no es trivial.
 
-Las bbdd transaccionales se han demostrado no tan eficientes cuando se trata de grandes cantidades de información y las grandes plataformas como Google, Facebook, etc. usan bases de datos sencillas y rápidas, las bbdd orientadas a objetos como **[[MongoDB|https://www.mongodb.com/es]]** son más ágiles a la hora de recuperar información, además de facilitar la escalabilidad.
+Los sistemas basados en bbdd NoSQL no son tan dependientes de las librerías de acceso a datos y estas no son tan complejas. La serialización / de-serialización de **Json** [[(ref 4)|Programación-Orientada-a-Datos-Estructurados#referencias]] es suficiente para importar la información de forma estructurada.
 
-Para lograr una mayor eficiencia es común usar usar procedimientos almacenados y funciones en las bbdd transacionales, y esto tiene consecuencias:
+### Eficiencia y redundancia
+Las bbdd SQL se han demostrado no tan eficientes cuando se trata de grandes volúmenes de información debido a su arquitectura compleja, gigantes de internet como Google, Facebook, etc. usan bbdd NoSQL, las bbdd orientadas a documentos. La ventaja radica en la simplicidad de la arquitectura y como consecuencia, son más ágiles a la hora de recuperar información, los mecanismos de replicación de datos son más sencillos y facilita la escalabilidad del sistema.
+
+###Lenguaje SQL vs NoSQL
+Para lograr una mayor eficiencia es común usar usar procedimientos almacenados y funciones en las bbdd SQL y esto tiene consecuencias:
 * Mantener la lógica de negocio en la bbdd dificulta la depuración y la trazabilidad de la aplicación.
-* El código **SQL** [[(ref 3)|Programación-Orientada-a-Datos-Estructurados#referencias]] que se ejecuta en la bbdd es más restrictivo, está aislado en la bbdd y no admite parámetros complejos. 
+* El código SQL que se ejecuta en la bbdd es más restrictivo, está aislado en la bbdd y no admite parámetros complejos. 
+
+En las bbdd NoSQL no hay código, tampoco soporta transacciones ACID o de múltiples documentos, pero normalmente se resuelve definiendo un modelo donde el documento contenga toda la información necesaria para no necesitar bloquear más que el documento en cuestión.
 
 ## Comunicación entre aplicaciones
 
 Realmente ya se está produciendo un cambio silencioso de modelo, las bases de datos orientadas a documentos, javascript, nodejs y Json, tienen buena parte de la culpa. 
 
-La necesidad de comunicar datos entre distintos sistemas nos ha llevado desde de los complejos sistemas de objetos distribuidos como **Corba** [[(ref 4)|Programación-Orientada-a-Datos-Estructurados#referencias]], a los servicios webs con sus esquemas xml (más accesibles) y finalmente el entorno de la web ha llevado la simplificación al extremo con los servicios REST.
+La necesidad de comunicar datos entre distintos sistemas nos ha llevado desde de los complejos sistemas de objetos distribuidos como **Corba** [[(ref 5)|Programación-Orientada-a-Datos-Estructurados#referencias]], a los servicios webs con sus esquemas xml (más accesibles) y finalmente el entorno de la web ha llevado la simplificación al extremo con los servicios REST.
 
 La serialización de JSON se está imponiendo como método de transferencia de información gracias a Javascript y a librerías como la de **[[Newtonsoft|http://www.newtonsoft.com/json]]** en .Net usada en este proyecto.
 
@@ -45,6 +52,7 @@ La habilidad de “**editar y continuar**” de VS ha sido la clave para consegu
 ## Referencias
 
 1. [[Wikipedia: Programación orientada a objetos|https://es.wikipedia.org/wiki/Programaci%C3%B3n_orientada_a_objetos]].
-2. [[Wikipedia: JSON|https://es.wikipedia.org/wiki/JSON]]
+2. [[Wikipedia: NoSQL|https://es.wikipedia.org/wiki/NoSQL]]
 3. [[SQL|https://es.wikipedia.org/wiki/SQL]]
-4. [[Wikipedia: Corba|https://es.wikipedia.org/wiki/CORBA]]
+4. [[Wikipedia: JSON|https://es.wikipedia.org/wiki/JSON]]
+5. [[Wikipedia: Corba|https://es.wikipedia.org/wiki/CORBA]]
