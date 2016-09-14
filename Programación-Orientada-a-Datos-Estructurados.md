@@ -13,19 +13,19 @@ Los métodos en PODE están aislados de los datos y se organizan en una estructu
 
 Los sistemas basados en bases de datos transaccionales necesitan el mantenimiento de dos sistemas en paralelo, el modelo de datos relacional y el modelo de datos lógico. Grandes librerías de acceso a datos facilitan esta tarea, pero no están exentas de complejidad, además una vez construido el modelo la modificación de éste no es trivial.
 
-Los sistemas basados en bbdd orientadas a documentos no necesitan grandes librerías de acceso a datos, la serialización / de-serialización de **Json** [[(ref 2)|Programación-orientada-a-estructuras-de-datos#referencias]] es suficiente para importar la información de forma estructurada.
+Los sistemas basados en bbdd orientadas a documentos no necesitan grandes librerías de acceso a datos, la serialización / de-serialización de **Json** [[(ref 2)|Programación-Orientada-a-Datos-Estructurados#referencias]] es suficiente para importar la información de forma estructurada.
 
 Las bbdd transaccionales se han demostrado no tan eficientes cuando se trata de grandes cantidades de información y las grandes plataformas como Google, Facebook, etc. usan bases de datos sencillas y rápidas, las bbdd orientadas a objetos como **[[MongoDB|https://www.mongodb.com/es]]** son más ágiles a la hora de recuperar información, además de facilitar la escalabilidad.
 
 Para lograr una mayor eficiencia es común usar usar procedimientos almacenados y funciones en las bbdd transacionales, y esto tiene consecuencias:
 * Mantener la lógica de negocio en la bbdd dificulta la depuración y la trazabilidad de la aplicación.
-* El código **SQL** [[(ref 3)|Programación-orientada-a-estructuras-de-datos#referencias]] que se ejecuta en la bbdd es más restrictivo, está aislado en la bbdd y no admite parámetros complejos. 
+* El código **SQL** [[(ref 3)|Programación-Orientada-a-Datos-Estructurados#referencias]] que se ejecuta en la bbdd es más restrictivo, está aislado en la bbdd y no admite parámetros complejos. 
 
 ## Comunicación entre aplicaciones
 
 Realmente ya se está produciendo un cambio silencioso de modelo, las bases de datos orientadas a documentos, javascript, nodejs y Json, tienen buena parte de la culpa. 
 
-La necesidad de comunicar datos entre distintos sistemas nos ha llevado desde de los complejos sistemas de objetos distribuidos como **Corba** [[(ref 4)|Programación-orientada-a-estructuras-de-datos#referencias]], a los servicios webs con sus esquemas xml (más accesibles) y finalmente el entorno de la web ha llevado la simplificación al extremo con los servicios REST.
+La necesidad de comunicar datos entre distintos sistemas nos ha llevado desde de los complejos sistemas de objetos distribuidos como **Corba** [[(ref 4)|Programación-Orientada-a-Datos-Estructurados#referencias]], a los servicios webs con sus esquemas xml (más accesibles) y finalmente el entorno de la web ha llevado la simplificación al extremo con los servicios REST.
 
 La serialización de JSON se está imponiendo como método de transferencia de información gracias a Javascript y a librerías como la de **[[Newtonsoft|http://www.newtonsoft.com/json]]** en .Net usada en este proyecto.
 
