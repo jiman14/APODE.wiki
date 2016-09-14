@@ -19,13 +19,13 @@ Las bbdd transaccionales se han demostrado no tan eficientes cuando se trata de 
 
 Para lograr una mayor eficiencia es común usar usar procedimientos almacenados y funciones en las bbdd transacionales, y esto tiene consecuencias:
 * Mantener la lógica de negocio en la bbdd dificulta la depuración y la trazabilidad de la aplicación.
-* El código **SQL** [[(ref 4)|https://es.wikipedia.org/wiki/SQL]] que se ejecuta en la bbdd es más restrictivo, está aislado en la bbdd y no admite parámetros complejos. 
+* El código **SQL** [[(ref 3)|https://es.wikipedia.org/wiki/SQL]] que se ejecuta en la bbdd es más restrictivo, está aislado en la bbdd y no admite parámetros complejos. 
 
 ## Comunicación entre aplicaciones
 
 Realmente ya se está produciendo un cambio silencioso de modelo, las bases de datos orientadas a documentos, javascript, nodejs y Json, tienen buena parte de la culpa. 
 
-La necesidad de comunicar datos entre distintos sistemas nos ha llevado desde de los complejos sistemas de objetos distribuidos como **Corba** [[(ref 5)|https://es.wikipedia.org/wiki/CORBA]], a los servicios webs con sus esquemas xml (más accesibles) y finalmente el entorno de la web ha llevado la simplificación al extremo con los servicios REST.
+La necesidad de comunicar datos entre distintos sistemas nos ha llevado desde de los complejos sistemas de objetos distribuidos como **Corba** [[(ref 4)|https://es.wikipedia.org/wiki/CORBA]], a los servicios webs con sus esquemas xml (más accesibles) y finalmente el entorno de la web ha llevado la simplificación al extremo con los servicios REST.
 
 La serialización de JSON se está imponiendo como método de transferencia de información gracias a Javascript y a librerías como la de **[[Newtonsoft|http://www.newtonsoft.com/json]]** en .Net usada en este proyecto.
 
