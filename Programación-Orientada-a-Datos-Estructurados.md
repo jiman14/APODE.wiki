@@ -15,11 +15,11 @@ Los sistemas basados en bases de datos transaccionales necesitan el mantenimient
 
 Los sistemas basados en bbdd orientadas a documentos no necesitan grandes librerías de acceso a datos, la serialización / de-serialización de **Json** [[(ref 2)|https://es.wikipedia.org/wiki/JSON]] es suficiente para importar la información de forma estructurada.
 
-Las bbdd transaccionales se han demostrado no tan eficientes cuando se trata de grandes cantidades de información y las grandes plataformas como Google, Facebook, etc. usan bases de datos sencillas y rápidas, las bbdd orientadas a objetos como [[**MongoDB**|https://www.mongodb.com/es]] son más ágiles a la hora de recuperar información, además de facilitar la escalabilidad.
+Las bbdd transaccionales se han demostrado no tan eficientes cuando se trata de grandes cantidades de información y las grandes plataformas como Google, Facebook, etc. usan bases de datos sencillas y rápidas, las bbdd orientadas a objetos como **[[MongoDB|https://www.mongodb.com/es]]** son más ágiles a la hora de recuperar información, además de facilitar la escalabilidad.
 
 Para lograr una mayor eficiencia es común usar usar procedimientos almacenados y funciones en las bbdd transacionales, y esto tiene consecuencias:
 * Mantener la lógica de negocio en la bbdd dificulta la depuración y la trazabilidad de la aplicación.
-* El código **[[SQL (ref 4)|https://es.wikipedia.org/wiki/SQL]]** que se ejecuta en la bbdd es más restrictivo, está aislado en la bbdd y no admite parámetros complejos. 
+* El código **SQL** [[(ref 4)|https://es.wikipedia.org/wiki/SQL]] que se ejecuta en la bbdd es más restrictivo, está aislado en la bbdd y no admite parámetros complejos. 
 
 ## Comunicación entre aplicaciones
 
@@ -27,7 +27,7 @@ Realmente ya se está produciendo un cambio silencioso de modelo, las bases de d
 
 La necesidad de comunicar datos entre distintos sistemas nos ha llevado desde de los complejos sistemas de objetos distribuidos como **Corba** [[(ref 5)|https://es.wikipedia.org/wiki/CORBA]], a los servicios webs con sus esquemas xml (más accesibles) y finalmente el entorno de la web ha llevado la simplificación al extremo con los servicios REST.
 
-La serialización de JSON se está imponiendo como método de transferencia de información gracias a Javascript y a librerías como la de [[**Newtonsoft**|http://www.newtonsoft.com/json]] en .Net usada en este proyecto.
+La serialización de JSON se está imponiendo como método de transferencia de información gracias a Javascript y a librerías como la de **[[Newtonsoft|http://www.newtonsoft.com/json]]** en .Net usada en este proyecto.
 
 En la programación orientada a objetos (POO) la serialización de los objetos se complica porque no solo están compuestos de datos. Y las librerías que facilitan la comunicación con los proveedores de datos también tienen sus inconvenientes como se expone en el punto anterior. 
 
@@ -37,7 +37,7 @@ En el modelo PODE se aísla la información en objetos Json, la ventaja de estos
 
 Las expresiones LAMBDA suelen ser complicadas de entender y requieren un esfuerzo adicional aumentando el coste del mantenimiento, por lo que el reto en APODE ha sido conseguir el mismo efecto sin modificar la lógica de programación.
 
-Para ello se utiliza la potencia de [[**Visual Studio**|https://www.visualstudio.com/]] que posee un gran depurador, un buen inspector de variables y un versátil módulo de ejecución en tiempo real desde línea de comandos, entre otros, para agilizar la programación.
+Para ello se utiliza la potencia de **[[Visual Studio|https://www.visualstudio.com/]]** que posee un gran depurador, un buen inspector de variables y un versátil módulo de ejecución en tiempo real desde línea de comandos, entre otros, para agilizar la programación.
 
 La habilidad de “**editar y continuar**” de VS ha sido la clave para conseguir programar en caliene. ¿Cómo? Eliminando la “necesidad” de crear funciones. Cada proceso tiene asociado un ID por lo que se pueden crear procesos dinámicamente y escribir su código (sin volver a compilar) utilizando “cases” en lugar de funciones.
 
