@@ -15,7 +15,7 @@ Los sistemas basados en bases de datos transaccionales necesitan el mantenimient
 
 Los sistemas basados en bbdd orientadas a documentos no necesitan grandes librerías de acceso a datos, la serialización / de-serialización de Json es suficiente para importar la información de forma estructurada.
 
-Las bbdd transaccionales se han demostrado no tan eficientes cuando se trata de grandes cantidades de información y las grandes plataformas como Google, Facebook, etc. usan bases de datos sencillas y rápidas, las bbdd orientadas a objetos como MongoDB son más ágiles a la hora de recuperar información, además de facilitar la escalabilidad.
+Las bbdd transaccionales se han demostrado no tan eficientes cuando se trata de grandes cantidades de información y las grandes plataformas como Google, Facebook, etc. usan bases de datos sencillas y rápidas, las bbdd orientadas a objetos como **MongoDB** [(ref 2)](https://www.mongodb.com/es) son más ágiles a la hora de recuperar información, además de facilitar la escalabilidad.
 
 Para lograr una mayor eficiencia es común usar usar procedimientos almacenados y funciones en las bbdd transacionales, y esto tiene consecuencias:
 * Mantener la lógica de negocio en la bbdd dificulta la depuración y la trazabilidad de la aplicación.
@@ -45,3 +45,4 @@ La habilidad de “**editar y continuar**” de VS ha sido la clave para consegu
 ## Referencias bibliográficas
 
 1. [[Wikipedia: Programación orientada a objetos|https://es.wikipedia.org/wiki/Programaci%C3%B3n_orientada_a_objetos]].
+2. [MongoDB](https://www.mongodb.com/es)
