@@ -25,7 +25,7 @@ Para lograr una mayor eficiencia es común usar usar procedimientos almacenados 
 
 Realmente ya se está produciendo un cambio silencioso de modelo, las bases de datos orientadas a documentos, javascript, nodejs y Json, tienen buena parte de la culpa. 
 
-La necesidad de comunicar datos entre distintos sistemas nos ha llevado desde de los complejos sistemas de objetos distribuidos como Corba, a los servicios webs con sus esquemas xml (más accesibles) y finalmente el entorno de la web ha llevado la simplificación al extremo con los servicios REST.
+La necesidad de comunicar datos entre distintos sistemas nos ha llevado desde de los complejos sistemas de objetos distribuidos como **Corba**[[(ref 4)|https://es.wikipedia.org/wiki/CORBA]], a los servicios webs con sus esquemas xml (más accesibles) y finalmente el entorno de la web ha llevado la simplificación al extremo con los servicios REST.
 
 La serialización de JSON se está imponiendo como método de transferencia de información gracias a Javascript y a librerías como la de Newtonsoft en .Net usada en este proyecto.
 
@@ -47,3 +47,4 @@ La habilidad de “**editar y continuar**” de VS ha sido la clave para consegu
 1. [[Wikipedia: Programación orientada a objetos|https://es.wikipedia.org/wiki/Programaci%C3%B3n_orientada_a_objetos]].
 2. [[MongoDB|https://www.mongodb.com/es]]
 3. [[Wikipedia: JSON|https://es.wikipedia.org/wiki/JSON]]
+4. [[Wikipedia: Corba|https://es.wikipedia.org/wiki/CORBA]]
