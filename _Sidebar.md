@@ -14,4 +14,4 @@
 * [[Programación orientada a datos estructurados|Programación-orientada-a-datos-estructurados]]
     * [[SQL vs NoSQL|Programación-orientada-a-datos-estructurados##sql-vs-nosql]]
     * [[Comunicación entre aplicaciones|Programación-orientada-a-datos-estructurados#comunicaci%C3%B3n-entre-aplicaciones]]
-    * [[Programación en caliente|Programación-orientada-a-datos-estructurados#programaci%C3%B3n-en-caliente]]
+    * [[Programación en caliente|Programación-orientada-a-datos-estructurados#programaci%C3%B3n-non-stop-en-caliente]]
