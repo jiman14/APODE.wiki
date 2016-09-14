@@ -30,9 +30,9 @@ En las bbdd NoSQL no hay código, tampoco soporta transacciones ACID o de múlti
 
 ## Comunicación entre aplicaciones
 
-Realmente ya se está produciendo un cambio silencioso de modelo, las bases de datos orientadas a documentos, javascript, nodejs y Json, tienen buena parte de la culpa. 
+Realmente ya se está produciendo un cambio de modelo, las bbdd NoSQL, javascript, nodejs y Json, son los principales causantes de este cambio. 
 
-La necesidad de comunicar datos entre distintos sistemas nos ha llevado desde de los complejos sistemas de objetos distribuidos como **Corba** [[(ref 5)|Programación-Orientada-a-Datos-Estructurados#referencias]], a los servicios webs con sus esquemas xml (más accesibles) y finalmente el entorno de la web ha llevado la simplificación al extremo con los servicios REST.
+La necesidad de comunicar datos entre distintos sistemas nos ha llevado desde de los complejos sistemas de objetos distribuidos como **Corba** [[(ref 5)|Programación-Orientada-a-Datos-Estructurados#referencias]], a los servicios webs con sus esquemas xml (más accesibles) y finalmente el entorno de la web ha llevado la simplificación al extremo con los servicios REST [[(ref 6)|Programación-Orientada-a-Datos-Estructurados#referencias]].
 
 La serialización de JSON se está imponiendo como método de transferencia de información gracias a Javascript y a librerías como la de **[[Newtonsoft|http://www.newtonsoft.com/json]]** en .Net usada en este proyecto.
 
@@ -56,3 +56,4 @@ La habilidad de “**editar y continuar**” de VS ha sido la clave para consegu
 3. [[SQL|https://es.wikipedia.org/wiki/SQL]]
 4. [[Wikipedia: JSON|https://es.wikipedia.org/wiki/JSON]]
 5. [[Wikipedia: Corba|https://es.wikipedia.org/wiki/CORBA]]
+6. [[Wikipedia: Servicios REST|https://es.wikipedia.org/wiki/Representational_State_Transfer]]
