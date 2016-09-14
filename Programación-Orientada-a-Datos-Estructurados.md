@@ -13,7 +13,7 @@ Los métodos en PODE están aislados de los datos y se organizan en una estructu
 
 Los sistemas basados en bases de datos transaccionales necesitan el mantenimiento de dos sistemas en paralelo, el modelo de datos relacional y el modelo de datos lógico. Grandes librerías de acceso a datos facilitan esta tarea, pero no están exentas de complejidad, además una vez construido el modelo la modificación de éste no es trivial.
 
-Los sistemas basados en bbdd orientadas a documentos no necesitan grandes librerías de acceso a datos, la serialización / de-serialización de Json es suficiente para importar la información de forma estructurada.
+Los sistemas basados en bbdd orientadas a documentos no necesitan grandes librerías de acceso a datos, la serialización / de-serialización de **Json**[[(ref 3)|https://es.wikipedia.org/wiki/JSON]] es suficiente para importar la información de forma estructurada.
 
 Las bbdd transaccionales se han demostrado no tan eficientes cuando se trata de grandes cantidades de información y las grandes plataformas como Google, Facebook, etc. usan bases de datos sencillas y rápidas, las bbdd orientadas a objetos como **MongoDB** [[(ref 2)|https://www.mongodb.com/es]] son más ágiles a la hora de recuperar información, además de facilitar la escalabilidad.
 
@@ -45,4 +45,5 @@ La habilidad de “**editar y continuar**” de VS ha sido la clave para consegu
 ## Referencias bibliográficas
 
 1. [[Wikipedia: Programación orientada a objetos|https://es.wikipedia.org/wiki/Programaci%C3%B3n_orientada_a_objetos]].
-2. [MongoDB](https://www.mongodb.com/es)
+2. [[MongoDB|https://www.mongodb.com/es]]
+3. [[Wikipedia: JSON|https://es.wikipedia.org/wiki/JSON]]
