@@ -19,7 +19,7 @@ Las bbdd transaccionales se han demostrado no tan eficientes cuando se trata de 
 
 Para lograr una mayor eficiencia es común usar usar procedimientos almacenados y funciones en las bbdd transacionales, y esto tiene consecuencias:
 * Mantener la lógica de negocio en la bbdd dificulta la depuración y la trazabilidad de la aplicación.
-* El código [[**SQL** (ref 4)|https://es.wikipedia.org/wiki/SQL]] que se ejecuta en la bbdd es más restrictivo, está aislado en la bbdd y no admite parámetros complejos. 
+* El código **[[SQL (ref 4)|https://es.wikipedia.org/wiki/SQL]]** que se ejecuta en la bbdd es más restrictivo, está aislado en la bbdd y no admite parámetros complejos. 
 
 ## Comunicación entre aplicaciones
 
